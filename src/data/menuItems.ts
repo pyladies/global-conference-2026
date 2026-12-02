@@ -22,7 +22,7 @@ export const getMenuItems = (t: (key: string) => string) => [
       { title: t("Schedule"), path: "/schedule" },
       { title: t("Sessions"), path: "/sessions" },
       { title: t("Speakers"), path: "/speakers" },
-      //{ title: t("Sprints"), path: "/sprints" },
+      { title: t("Sprints"), path: "/sprints" },
       { title: t("How to Join"), path: "/attending" },
       { title: t("How to Watch"), path: "/watch" },
       { title: t("Speaker Guide"), path: "/speaker-guide" },
