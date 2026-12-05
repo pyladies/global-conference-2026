@@ -1,14 +1,9 @@
 ---
-import { Image } from "astro:assets";
 import Container from "@components/container.astro";
 import Sectionhead from "@components/sectionhead.astro";
 import Link from "@components/ui/link.astro";
 import Layout from "@layouts/Layout.astro";
-import disjointJoinVoice from "../../assets/speaker-guide/disjoint-1-join-voice.webp";
-import disjointActivities from "../../assets/speaker-guide/disjoint-2-activities.webp";
-import disjointSearch from "../../assets/speaker-guide/disjoint-3-search.webp";
-import disjointMainStage from "../../assets/speaker-guide/disjoint-4-main-stage.webp";
-import { getLangFromUrl, useTranslations } from '../../i18n/utils';
+import { getLangFromUrl, useTranslations, useTranslatedPath } from '../../i18n/utils';
 import { getLocaleStaticPaths } from "../../i18n/locales";
 
 export function getStaticPaths() {
@@ -17,6 +12,7 @@ export function getStaticPaths() {
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+const translatePath = useTranslatedPath(lang);
 
 const sections = [
   { id: "talks", title: t("Talks") },
@@ -122,37 +118,10 @@ const explainer = "rounded-lg border border-hairline/40 bg-accent/10 p-4 text-in
       <h2 class="text-3xl mt-4 py-10" id="disjoint">{t("Disjoint")}</h2>
       <div class={card}>
         <p>{t("Disjoint is a virtual world tool within Discord. We have set it up so that main stage speakers can jump in, actually present and talk to the viewers in the watch party, see their comments live and interact with them.")}</p>
-        <h3 class="mt-6 text-xl font-semibold">{t("Four simple steps")}</h3>
-        <ol class="mt-3 list-decimal space-y-6 pl-6">
-          <li>
-            <p set:html={t("Join the <a class=\"underline\" href=\"https://discord.com/channels/1267549044163743867/1576743143951306833\" target=\"_blank\" rel=\"noopener noreferrer\">#main-stage-voice</a> voice channel.")} />
-            <Image class="mt-3 rounded-lg border border-hairline/40" src={disjointJoinVoice} alt={t("The Discord channel list with the main-stage-voice voice channel circled")} widths={[480, 800]} sizes="(min-width: 768px) 800px, 100vw" />
-          </li>
-          <li>
-            <p>{t("Open the Activities panel (the icon with four squares).")}</p>
-            <Image class="mt-3 rounded-lg border border-hairline/40" src={disjointActivities} alt={t("The Start An Activity button, the four-square icon, circled in the voice controls")} widths={[480, 800]} sizes="(min-width: 768px) 800px, 100vw" />
-          </li>
-          <li>
-            <p>{t("Search for Disjoint, and launch it.")}</p>
-            <Image class="mt-3 rounded-lg border border-hairline/40" src={disjointSearch} alt={t("The Activities search with Disjoint typed in and the Disjoint activity shown")} widths={[480, 800]} sizes="(min-width: 768px) 800px, 100vw" />
-          </li>
-          <li>
-            <p>{t("In Disjoint, choose your character, then head left down the hall to the Main Stage area. You can walk right up onto the stage, since you are a speaker.")}</p>
-            <Image class="mt-3 rounded-lg border border-hairline/40" src={disjointMainStage} alt={t("A character in the Disjoint lobby with an arrow pointing left, down the hall")} widths={[480, 800]} sizes="(min-width: 768px) 800px, 100vw" />
-          </li>
-        </ol>
-          <h3 class="mt-6 text-xl font-semibold">{t("Watch how it works")}</h3>
-          <p class="mt-3">{t("Watch the following video to learn how to use it.")}</p>
-          <div class="mt-4 aspect-video w-full overflow-hidden rounded-lg border border-hairline/40">
-            <iframe
-              class="h-full w-full"
-              src="https://www.youtube-nocookie.com/embed/eSQWbYT2jvk"
-              title={t("How to use Disjoint as a speaker")}
-              loading="lazy"
-              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen
-            ></iframe>
-          </div>
+        <p class="mt-3">{t("The step-by-step tutorial, with screenshots and a video, is on the How to Watch page. As a speaker, you can walk right up onto the stage in the Main Stage area.")}</p>
+        <Link href={translatePath("/watch#join-disjoint")} style="primary" class="mt-5">
+          {t("How to join Disjoint")}
+        </Link>
       </div>
     </div>
   </Container>

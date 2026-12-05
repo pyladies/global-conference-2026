@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyLadiesCon 2026\n"
 "Report-Msgid-Bugs-To: Open a PR 🤗\n"
-"POT-Creation-Date: 2026-12-01T21:25:31.486Z\n"
+"POT-Creation-Date: 2026-12-05T11:49:48.863Z\n"
 "PO-Revision-Date: 2025-11-21T08:09:32.027Z\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -75,10 +75,13 @@ msgstr ""
 "Sessões práticas em que acompanhas os passos e constróis algo por ti. Traz o "
 "teu portátil e sai com uma competência nova que praticaste de facto."
 
-#: src/components/event.astro:38 src/data/menuItems.ts:25
-#: src/pages/[lang]/schedule.astro:133 src/pages/[lang]/schedule.astro:134
+#: src/components/event.astro:38 src/components/program/schedulegrid.astro:197
+#: src/components/program/schedulegrid.astro:201
+#: src/components/program/schedulegrid.astro:288
+#: src/components/program/sprintlist.astro:48 src/data/menuItems.ts:25
 #: src/pages/[lang]/speaker-guide.astro:20
-#: src/pages/[lang]/speaker-guide.astro:102
+#: src/pages/[lang]/speaker-guide.astro:102 src/pages/[lang]/sprints.astro:35
+#: src/pages/[lang]/sprints.astro:39
 msgid "Sprints"
 msgstr "Sprints"
 
@@ -309,7 +312,7 @@ msgstr "A conferência online das comunidades PyLadies de todo o mundo."
 msgid "About the job:"
 msgstr "Sobre a vaga:"
 
-#: src/components/jobsboard.astro:38
+#: src/components/jobsboard.astro:38 src/components/program/sprintlist.astro:90
 msgid "Read more"
 msgstr "Ler mais"
 
@@ -467,6 +470,36 @@ msgstr "Obtém o teu bilhete"
 msgid "How to Join"
 msgstr "Como Participar"
 
+#: src/components/program/schedulefilter.astro:24
+msgid "Full schedule"
+msgstr ""
+
+#: src/components/program/schedulefilter.astro:29
+msgid "Schedule by kind of session"
+msgstr ""
+
+#: src/components/program/schedulegrid.astro:238 src/data/menuItems.ts:22
+#: src/pages/[lang]/_schedule.astro:23
+#: src/pages/[lang]/schedule/[kind].astro:34
+#: src/pages/[lang]/schedule/[kind].astro:37 src/pages/[lang]/schedule.astro:26
+#: src/pages/[lang]/schedule.astro:30
+msgid "Schedule"
+msgstr "Horário"
+
+#: src/components/program/schedulegrid.astro:243
+#: src/components/program/schedulegrid.astro:254
+msgid "Day"
+msgstr ""
+
+#: src/components/program/schedulegrid.astro:292
+#: src/components/program/sprintlist.astro:53
+msgid "Sprint projects:"
+msgstr ""
+
+#: src/components/program/schedulegrid.astro:294
+msgid "See all sprint projects"
+msgstr ""
+
 #: src/components/sessions/filter.astro:20
 msgid "Search"
 msgstr "Pesquisar"
@@ -536,39 +569,39 @@ msgstr "Popular"
 msgid "Get Started"
 msgstr "Começar"
 
-#: src/components/sponsors_gallery.astro:47
+#: src/components/sponsors_gallery.astro:53
 msgid "Champion"
 msgstr "Champion"
 
-#: src/components/sponsors_gallery.astro:54
+#: src/components/sponsors_gallery.astro:61
 msgid "Supporters"
 msgstr "Supporters"
 
-#: src/components/sponsors_gallery.astro:61
+#: src/components/sponsors_gallery.astro:68
 msgid "Connectors"
 msgstr "Connectors"
 
-#: src/components/sponsors_gallery.astro:68
+#: src/components/sponsors_gallery.astro:75
 msgid "Partner"
 msgstr "Parceiro"
 
-#: src/components/sponsors_gallery.astro:76
+#: src/components/sponsors_gallery.astro:83
 msgid "Non-Financial Contributors"
 msgstr ""
 
-#: src/components/sponsors_gallery.astro:93
+#: src/components/sponsors_gallery.astro:104
 msgid "Meet the sponsors of our conference."
 msgstr "Conhece os patrocinadores da nossa conferência."
 
-#: src/components/sponsors_gallery.astro:94 src/data/menuItems.ts:11
+#: src/components/sponsors_gallery.astro:105 src/data/menuItems.ts:11
 msgid "Our Sponsors"
 msgstr "Os Nossos Patrocinadores"
 
-#: src/components/sponsors_gallery.astro:123
+#: src/components/sponsors_gallery.astro:112
 msgid "Our sponsors coming soon"
 msgstr "Os nossos patrocinadores em breve"
 
-#: src/components/sponsors_gallery.astro:124
+#: src/components/sponsors_gallery.astro:113
 msgid ""
 "Sponsorship for this edition is still open, so there is nobody to thank here "
 "just yet. Take a look at the sponsorship page to find out how your "
@@ -578,17 +611,17 @@ msgstr ""
 "agradecer aqui. Dá uma olhada na página de patrocínio para descobrir como a "
 "tua organização pode apoiar a conferência."
 
-#: src/components/sponsors_gallery.astro:132
-#: src/components/sponsors_gallery.astro:154
+#: src/components/sponsors_gallery.astro:121
+#: src/components/sponsors_gallery.astro:191
 msgid "See sponsorship options"
 msgstr "Ver opções de patrocínio"
 
-#: src/components/sponsors_gallery.astro:144
+#: src/components/sponsors_gallery.astro:181
 msgid "Want to see your logo here?"
 msgstr "Queres ver o teu logótipo aqui?"
 
 #
-#: src/components/sponsors_gallery.astro:147
+#: src/components/sponsors_gallery.astro:184
 msgid ""
 "Sponsorship for this edition is still open. Take a look at the sponsorship "
 "page to find out how your organization can support the conference."
@@ -697,12 +730,6 @@ msgstr "Blog"
 msgid "Conference"
 msgstr "Conferência"
 
-#: src/data/menuItems.ts:22 src/pages/[lang]/_schedule.astro:23
-#: src/pages/[lang]/schedule.astro:137 src/pages/[lang]/schedule.astro:141
-#: src/pages/[lang]/schedule.astro:171
-msgid "Schedule"
-msgstr "Horário"
-
 #: src/data/menuItems.ts:23 src/pages/[lang]/_sessions.astro:70
 #: src/pages/[lang]/session/[...session].astro:53
 #: src/pages/[lang]/sessions.astro:45
@@ -716,8 +743,8 @@ msgstr "Sessões"
 msgid "Speakers"
 msgstr "Oradoras"
 
-#: src/data/menuItems.ts:27 src/pages/[lang]/watch.astro:20
-#: src/pages/[lang]/watch.astro:24
+#: src/data/menuItems.ts:27 src/pages/[lang]/watch.astro:31
+#: src/pages/[lang]/watch.astro:35
 msgid "How to Watch"
 msgstr ""
 
@@ -782,7 +809,7 @@ msgstr ""
 msgid "Back to homepage"
 msgstr "Voltar à página inicial"
 
-#: src/pages/[lang]/_schedule.astro:22 src/pages/[lang]/schedule.astro:140
+#: src/pages/[lang]/_schedule.astro:22 src/pages/[lang]/schedule.astro:29
 msgid "What Awaits You at PyLadiesCon"
 msgstr "O Que Te Espera na PyLadiesCon"
 
@@ -1576,12 +1603,21 @@ msgstr ""
 "As vagas dos nossos patrocinadores serão listadas aqui mais perto da "
 "conferência. Se quiser publicar uma vaga, entre em contacto connosco."
 
-#: src/pages/[lang]/schedule.astro:149 src/pages/[lang]/sessions.astro:57
+#: src/pages/[lang]/schedule/[kind].astro:43 src/pages/[lang]/schedule.astro:44
+#: src/pages/[lang]/sprints.astro:53
+msgid "Times are shown in this timezone:"
+msgstr ""
+
+#: src/pages/[lang]/schedule/[kind].astro:46 src/pages/[lang]/sprints.astro:56
+msgid "See the full schedule"
+msgstr ""
+
+#: src/pages/[lang]/schedule.astro:38 src/pages/[lang]/sessions.astro:57
 #: src/pages/[lang]/speakers.astro:43
 msgid "Programme coming soon"
 msgstr "Programação em breve"
 
-#: src/pages/[lang]/schedule.astro:150
+#: src/pages/[lang]/schedule.astro:39
 msgid ""
 "We are still putting the programme together. Tutorials, workshops, sprints, "
 "open spaces, PyJam and panels will be announced here — check back soon!"
@@ -1589,29 +1625,21 @@ msgstr ""
 "Ainda estamos a montar a programação. Aqui anunciaremos os tutoriais, "
 "workshops, sprints, espaços abertos, PyJam e painéis — volta em breve!"
 
-#: src/pages/[lang]/schedule.astro:155
-msgid "Times are shown in this timezone:"
-msgstr ""
-
-#: src/pages/[lang]/schedule.astro:161
+#: src/pages/[lang]/schedule.astro:50
 msgid "Subscribe to the whole schedule"
 msgstr ""
 
-#: src/pages/[lang]/schedule.astro:163
+#: src/pages/[lang]/schedule.astro:52
 msgid ""
 "Add every session to your own calendar in one step. It is a subscription, so "
 "your calendar keeps itself up to date when the schedule changes, and shows "
 "each session in your own timezone."
 msgstr ""
 
-#: src/pages/[lang]/schedule.astro:167
+#: src/pages/[lang]/schedule.astro:56
 msgid ""
 "Only want one session? Open it from the schedule: its page has the same "
 "buttons for that session alone."
-msgstr ""
-
-#: src/pages/[lang]/schedule.astro:176 src/pages/[lang]/schedule.astro:184
-msgid "Day"
 msgstr ""
 
 #: src/pages/[lang]/session/[...session].astro:34
@@ -1635,7 +1663,7 @@ msgid "Room"
 msgstr "Sala"
 
 #: src/pages/[lang]/session/[...session].astro:136
-#: src/pages/[lang]/watch.astro:92
+#: src/pages/[lang]/watch.astro:163
 msgid "Watch on YouTube"
 msgstr ""
 
@@ -1828,9 +1856,24 @@ msgstr ""
 msgid "Read the Open Spaces Guide"
 msgstr ""
 
-#: src/pages/[lang]/speaker-guide.astro:119
-msgid "More information soon"
-msgstr "Mais informações em breve"
+#: src/pages/[lang]/speaker-guide.astro:120 src/pages/[lang]/watch.astro:113
+msgid ""
+"Disjoint is a virtual world tool within Discord. We have set it up so that "
+"main stage speakers can jump in, actually present and talk to the viewers in "
+"the watch party, see their comments live and interact with them."
+msgstr ""
+
+#: src/pages/[lang]/speaker-guide.astro:121
+msgid ""
+"The step-by-step tutorial, with screenshots and a video, is on the How to "
+"Watch page. As a speaker, you can walk right up onto the stage in the Main "
+"Stage area."
+msgstr ""
+
+#: src/pages/[lang]/speaker-guide.astro:123 src/pages/[lang]/watch.astro:25
+#: src/pages/[lang]/watch.astro:70 src/pages/[lang]/watch.astro:110
+msgid "How to join Disjoint"
+msgstr ""
 
 #: src/pages/[lang]/sponsors.astro:235
 msgid "2025 attendees"
@@ -1975,11 +2018,11 @@ msgstr ""
 "As pessoas participantes vieram de 72 países no total; «Outros» agrupa os 64 "
 "que ficam fora dos nove primeiros."
 
-#: src/pages/[lang]/sprints.astro:87
+#: src/pages/[lang]/sprints.astro:38
 msgid "Share, learn and contribute!"
 msgstr "Partilha, aprende e contribui!"
 
-#: src/pages/[lang]/sprints.astro:90
+#: src/pages/[lang]/sprints.astro:41
 msgid ""
 "Sprints are informal coding sessions, and knowledge sharing where people "
 "gather together to work on Open-Source projects, suggest changes in existing "
@@ -1992,7 +2035,7 @@ msgstr ""
 "oportunidade para aprendizagem e auto-desenvolvimento enquanto contribuis "
 "para projetos Open Source."
 
-#: src/pages/[lang]/sprints.astro:92
+#: src/pages/[lang]/sprints.astro:43
 msgid ""
 "We encourage maintainers to submit their projects by checking out our <a "
 "href=\"https://conference.pyladies.com/docs/speakers/sprints_guide/\" "
@@ -2002,15 +2045,15 @@ msgstr ""
 "href=\"https://conference.pyladies.com/docs/speakers/sprints_guide/\" "
 "class=\"text-accent\" target=\"_blank\">guia de sprints</a>."
 
-#: src/pages/[lang]/sprints.astro:94
-msgid "Sprint dates and times are still to be confirmed (TBD)."
-msgstr "As datas e horários dos sprints ainda estão por confirmar."
+#: src/pages/[lang]/sprints.astro:45
+msgid "Sprints will run on Monday, December 7, from 15:00 to 23:00 UTC."
+msgstr ""
 
-#: src/pages/[lang]/sprints.astro:100
+#: src/pages/[lang]/sprints.astro:66
 msgid "Sprint projects coming soon"
 msgstr "Projetos para os sprints em breve"
 
-#: src/pages/[lang]/sprints.astro:101
+#: src/pages/[lang]/sprints.astro:67
 msgid ""
 "We are still gathering the projects for this edition. If you maintain an "
 "open source project and would like to host a sprint, check out our sprints "
@@ -2189,52 +2232,79 @@ msgstr "Ver todas"
 msgid "Group by Team"
 msgstr "Agrupar por equipa"
 
-#: src/pages/[lang]/watch.astro:23
+#: src/pages/[lang]/watch.astro:23 src/pages/[lang]/watch.astro:50
+msgid "How to watch the event"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:24 src/pages/[lang]/watch.astro:55
+#: src/pages/[lang]/watch.astro:87
+msgid "How to join workshops"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:34
 msgid "Follow the conference live"
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:26
+#: src/pages/[lang]/watch.astro:37
 msgid ""
 "The best way to enjoy the conference is on Discord: watch the talks together "
 "in the watch party, and join the workshops, open spaces and sprints."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:32
-msgid "How to watch the event"
+#: src/pages/[lang]/watch.astro:41 src/pages/[lang]/watch.astro:42
+msgid "On this page"
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:36
+#: src/pages/[lang]/watch.astro:54
+msgid ""
+"This covers everything that happens on the Main Stage in the schedule: the "
+"talks and PyJam. Workshops are different: they happen on Discord only, so "
+"head to the next section to learn how to join them."
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:59
 msgid ""
 "Join the watch party on Discord and watch together with the other attendees, "
 "speakers and organizers, and chat while you do."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:38
+#: src/pages/[lang]/watch.astro:61
 msgid "Make sure you are registered in the server."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:38
+#: src/pages/[lang]/watch.astro:61
 msgid "Here is how."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:39
+#: src/pages/[lang]/watch.astro:62
 msgid ""
 "Join the <code class=\"text-accent\">#main-stage-voice</code> voice channel."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:40
+#: src/pages/[lang]/watch.astro:63
 msgid "Mute your microphone."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:41
+#: src/pages/[lang]/watch.astro:64
 msgid "Click on the shared screen to start watching the stream."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:46
+#: src/pages/[lang]/watch.astro:69
+msgid "New!"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:69
+msgid ""
+"There is also a new, optional way to watch: Disjoint, a virtual world inside "
+"Discord. You do not need it to follow the conference, as the watch party "
+"works just as well."
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:74
 msgid "What is a watch party?"
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:48
+#: src/pages/[lang]/watch.astro:76
 msgid ""
 "A watch party is a Discord voice channel where everybody watches the same "
 "stream together. One Discord account, run by the organizers, shares its "
@@ -2243,41 +2313,37 @@ msgid ""
 "the voice channel to react with the other attendees."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:54
+#: src/pages/[lang]/watch.astro:82
 msgid "How to join the Discord server"
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:59
-msgid "How to join workshops"
-msgstr ""
-
-#: src/pages/[lang]/watch.astro:61
+#: src/pages/[lang]/watch.astro:89
 msgid ""
 "Workshops are interactive, so they are not streamed on YouTube: they happen "
 "only on Discord."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:65
+#: src/pages/[lang]/watch.astro:93
 msgid ""
 "Enroll in the workshops you want to attend in the <code class=\"text-"
 "accent\">#workshop-registration</code> channel."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:66
+#: src/pages/[lang]/watch.astro:94
 msgid ""
 "Once you are enrolled, the Discord channel of each workshop (a Stage "
 "channel) shows up in your channel list."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:67
+#: src/pages/[lang]/watch.astro:95
 msgid "When the workshop starts, join its Stage channel."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:72
+#: src/pages/[lang]/watch.astro:100
 msgid "What is a Stage channel?"
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:74
+#: src/pages/[lang]/watch.astro:102
 msgid ""
 "A Stage channel is a Discord channel made for events with a few speakers and "
 "a big audience. Think of it as a virtual stage: the speakers are on the "
@@ -2285,7 +2351,7 @@ msgid ""
 "audience listens and watches with their microphones off."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:77
+#: src/pages/[lang]/watch.astro:105
 msgid ""
 "If you want to speak, use the Request to Speak button, which is like raising "
 "your hand. The speaker or a volunteer moderator can then bring you onto the "
@@ -2294,11 +2360,76 @@ msgid ""
 "channel at any time."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:82
+#: src/pages/[lang]/watch.astro:115
+msgid ""
+"Disjoint is an optional way to watch the conference. If you prefer, you can "
+"simply join the <code class=\"text-accent\">#main-stage-voice</code> voice "
+"channel instead, as explained in the watch party steps above."
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:118
+msgid "Four simple steps"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:121
+msgid ""
+"Join the <a class=\"underline\" href=\"https://discord.com/channels/"
+"1267549044163743867/1576743143951306833\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">#main-stage-voice</a> voice channel."
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:122
+msgid ""
+"The Discord channel list with the main-stage-voice voice channel circled"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:125
+msgid "Open the Activities panel (the icon with four squares)."
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:126
+msgid ""
+"The Start An Activity button, the four-square icon, circled in the voice "
+"controls"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:129
+msgid "Search for Disjoint, and launch it."
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:130
+msgid ""
+"The Activities search with Disjoint typed in and the Disjoint activity shown"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:133
+msgid ""
+"In Disjoint, choose your character, then head left down the hall to the Main "
+"Stage area."
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:134
+msgid ""
+"A character in the Disjoint lobby with an arrow pointing left, down the hall"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:137
+msgid "Watch how it works"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:138
+msgid "Watch the following video to learn how to use it."
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:143
+msgid "How to use Disjoint"
+msgstr ""
+
+#: src/pages/[lang]/watch.astro:153
 msgid "Prefer not to join Discord?"
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:85
+#: src/pages/[lang]/watch.astro:156
 msgid ""
 "If you would rather not join our conference Discord, you can watch the talks "
 "directly on YouTube. We don't recommend it: you would miss the chance to "
@@ -2306,9 +2437,15 @@ msgid ""
 "workshops, open spaces and sprints."
 msgstr ""
 
-#: src/pages/[lang]/watch.astro:100
+#: src/pages/[lang]/watch.astro:171
 msgid "You are right, let's go to Discord"
 msgstr ""
+
+#~ msgid "More information soon"
+#~ msgstr "Mais informações em breve"
+
+#~ msgid "Sprint dates and times are still to be confirmed (TBD)."
+#~ msgstr "As datas e horários dos sprints ainda estão por confirmar."
 
 #~ msgid "Start"
 #~ msgstr "Início"
